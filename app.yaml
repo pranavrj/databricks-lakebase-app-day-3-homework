@@ -1,0 +1,13 @@
+command:
+  - "python"
+  - "weather_mcp_server.py"
+
+resources:
+  - name: requirements
+    source:
+      path: ./requirements.txt
+
+env:
+  # Precipitation-probability threshold (%) used by predict_umbrella_needed.
+  - name: UMBRELLA_THRESHOLD
+    value: "40"
